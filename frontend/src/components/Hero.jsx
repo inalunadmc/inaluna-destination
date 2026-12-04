@@ -4,20 +4,18 @@ import { useLanguage } from '../context/LanguageContext';
 
 const heroImages = [
   {
-    // Slide 1 — Cocora Valley (wax palms + mountain). Clean existing asset.
-    // Replace with the "hiker with brown hat & orange jacket" version when provided.
-    src: '/axm-cocora1.webp',
+    // Slide 1 — Cocora Valley traveler (brown hat + orange jacket among wax palms)
+    src: '/hero-slide1-cocora-traveler.jpg',
     position: 'center'
   },
   {
     // Slide 2 — Cartagena colonial street with colorful balconies, doors and flowers
-    src: '/ctg-calles4.webp',
+    src: '/hero-slide2-cartagena-street.jpg',
     position: 'center'
   },
   {
-    // Slide 3 — Elegant panoramic Colombia (Cartagena Clock Tower at night placeholder).
-    // Replace with a clean Bogotá panoramic when provided.
-    src: '/ctg-torre-reloj.jpg',
+    // Slide 3 — Bogotá panoramic sunset with Cerros Orientales and Monserrate
+    src: '/hero-slide3-bogota-cerros.jpg',
     position: 'center'
   },
   {
