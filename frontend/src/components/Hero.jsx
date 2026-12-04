@@ -4,11 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 
 const heroImages = [
   {
-    src: '/hero-cocora-hat.jpg',
-    position: 'center'
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1672851612770-f969b3efc02d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxDb2xvbWJpYSUyMHZpYnJhbnQlMjBjb2xvcmZ1bCUyMGxhbmRzY2FwZSUyMGx1eHVyeSUyMHRyYXZlbCUyMENvY29yYSUyMHZhbGxleXxlbnwwfHx8fDE3ODExMTg4OTF8MA&ixlib=rb-4.1.0&q=85',
+    src: '/axm-cocora1.webp',
     position: 'center'
   },
   {
