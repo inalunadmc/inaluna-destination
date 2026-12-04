@@ -4,7 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 
 const heroImages = [
   {
-    src: '/ctg-atardecer.webp',
+    src: '/mde-valle-aburra-sunset.jpg',
     position: 'center'
   },
   {
