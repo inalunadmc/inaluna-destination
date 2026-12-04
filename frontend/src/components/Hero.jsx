@@ -4,19 +4,25 @@ import { useLanguage } from '../context/LanguageContext';
 
 const heroImages = [
   {
+    // Slide 1 — Cocora Valley (wax palms + mountain). Clean existing asset.
+    // Replace with the "hiker with brown hat & orange jacket" version when provided.
     src: '/axm-cocora1.webp',
     position: 'center'
   },
   {
+    // Slide 2 — Cartagena colonial street with colorful balconies, doors and flowers
+    src: '/ctg-calles4.webp',
+    position: 'center'
+  },
+  {
+    // Slide 3 — Elegant panoramic Colombia (Cartagena Clock Tower at night placeholder).
+    // Replace with a clean Bogotá panoramic when provided.
+    src: '/ctg-torre-reloj.jpg',
+    position: 'center'
+  },
+  {
+    // Slide 4 — Medellín golden hour (Coltejer + Aburrá Valley)
     src: '/mde-valle-aburra-sunset.jpg',
-    position: 'center'
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1560242374-ca6dd3434522?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxDYXJ0YWdlbmElMjBDb2xvbWJpYSUyMGNvbG9yZnVsJTIwY29sb25pYWwlMjBidWlsZGluZ3MlMjBzdW5zZXQlMjBsdXh1cnl8ZW58MHx8fHwxNzgxMTE4ODkxfDA&ixlib=rb-4.1.0&q=85',
-    position: 'center'
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1631134942435-448dbf07a42a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxDb2xvbWJpYSUyMHZpYnJhbnQlMjBjb2xvcmZ1bCUyMGxhbmRzY2FwZSUyMGx1eHVyeSUyMHRyYXZlbCUyMENvY29yYSUyMHZhbGxleXxlbnwwfHx8fDE3ODExMTg4OTF8MA&ixlib=rb-4.1.0&q=85',
     position: 'center'
   }
 ];
